@@ -1,13 +1,13 @@
 # IMDB Movies (SQL)
 ## Project Overview
 
-This project focuses on analysing IMDb movie data using SQL and MySQL. The objective is to explore movie-related information, perform data analysis, and answer business questions using SQL queries.
+This project focuses on analysing IMDB movie data using SQL and MySQL. The objective is to explore movie-related information, perform data analysis, and answer business questions using SQL queries.
 
 This project was completed as part of the DataMites Data Analyst Capstone Programme.
 
 ## Project Objectives
 
-- Explore and analyse IMDb movie data.
+- Explore and analyse IMDB movie data.
 - Identify popular and highly rated movies.
 - Analyse movie revenue, budget, and profitability.
 - Perform director-related analysis.
